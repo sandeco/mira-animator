@@ -4,6 +4,17 @@ Mudanças de cada versão do `mira-animator`, em linguagem de quem usa.
 
 O histórico começa na 0.1.51. Para o que veio antes, veja o `git log`.
 
+## 0.1.70
+
+### Corrigido
+
+**`/mira-webview` não é mais apagado pelo antivírus.** O Kaspersky acusava o `SKILL.md` como
+cavalo de troia (falso positivo, `HEUR:Trojan.ANSI.Skibadur.genw`) e o excluía. A skill foi
+reconstruída: o `SKILL.md` ficou só com texto e o código do slide foi para
+`references/webview-slide.html`. O fallback de site bloqueado (`data-blocked`) agora tem a
+regra CSS que faltava, e o iframe não pede mais permissão de localização nem de leitura da
+área de transferência.
+
 ## 0.1.69
 
 ### Corrigido
